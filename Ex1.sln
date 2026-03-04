@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ex1", "Ex1\Ex1.csproj", "{CA3442B0-9329-4AB2-812D-4062625E1F57}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ex1.2", "ex1.2\ex1.2.csproj", "{59B3B67F-8C0E-432F-94AA-8F4CD79ED0C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA3442B0-9329-4AB2-812D-4062625E1F57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA3442B0-9329-4AB2-812D-4062625E1F57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA3442B0-9329-4AB2-812D-4062625E1F57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA3442B0-9329-4AB2-812D-4062625E1F57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59B3B67F-8C0E-432F-94AA-8F4CD79ED0C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59B3B67F-8C0E-432F-94AA-8F4CD79ED0C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59B3B67F-8C0E-432F-94AA-8F4CD79ED0C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59B3B67F-8C0E-432F-94AA-8F4CD79ED0C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
